@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Sovereign Vault</string>
+    <string-array name="gold_units">
+        <item>Lượng (Cây)</item>
+        <item>Chỉ</item>
+        <item>Gram</item>
+        <item>Ounce</item>
+    </string-array>
+    <string-array name="gold_types_array">
+        <item>SJC 9999 (Miếng)</item>
+        <item>SJC Nhẫn 9999</item>
+        <item>DOJI Hà Nội</item>
+        <item>DOJI HCM</item>
+        <item>DOJI Trang sức</item>
+        <item>PNJ Hà Nội</item>
+        <item>PNJ 24K</item>
+        <item>Bảo Tín SJC</item>
+        <item>Bảo Tín 9999</item>
+        <item>VN Gold SJC</item>
+        <item>Viettin SJC</item>
+        <item>Vàng Thế Giới (XAU/USD)</item>
+    </string-array>
+    <string-array name="chart_days_options">
+        <item>7 ngày</item>
+        <item>15 ngày</item>
+        <item>30 ngày</item>
+        <item>3 tháng</item>
+        <item>1 năm</item>
+    </string-array>
+</resources>
